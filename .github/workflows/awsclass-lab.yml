@@ -18,3 +18,7 @@ jobs:
     steps:
       - name: Run a one-line script
         run: ls -la
+    
+      - name: check path
+        run: cd ../
+       
