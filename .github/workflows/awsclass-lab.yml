@@ -17,4 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run a one-line script
-        run: echo AWS_LAB
+        run: |
+          chmod +x ./my-script.sh
+          ./my-script.sh
