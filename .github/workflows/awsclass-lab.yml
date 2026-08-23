@@ -1,24 +1,20 @@
 name: aws-lab
 
-# Controls when the workflow will run
 on:
-  # Triggers the workflow on push or pull request events but only for the "main" branch
   push:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   aws-lab:
     runs-on: ubuntu-latest
     steps:
-      - name: Run a one-line script
-        run: ls -la
-    
-      - name: check path
-        run: cd ../
-       
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run my-script.sh
+        run: |
+          chmod +x my-script.sh
+          ./my-script.sh
