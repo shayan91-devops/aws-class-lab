@@ -18,5 +18,6 @@ jobs:
     steps:
       - name: Run a one-line script
         run: |
-          chmod +x ./my-script.sh
+          pwd
+          chmod +x ../../my-script.sh
           ./my-script.sh
